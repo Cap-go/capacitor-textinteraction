@@ -9,7 +9,7 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 @CapacitorPlugin(name = "TextInteraction")
 public class TextInteractionPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.1";
+    private final String pluginVersion = "9.0.2";
 
     private static final String LOCKED_ERROR = "TextInteraction state is locked by config (plugins.TextInteraction.locked)";
 
